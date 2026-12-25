@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>promo.chá | Grupo grátis de achados de chá e matcha</title>
+<meta name="description" content="Ofertas de chá, matcha, bules e acessórios em um grupo grátis no WhatsApp.">
+<meta name="theme-color" content="#070B08">
+<link rel="icon" href="icone.png">
+<link rel="preload" href="titulo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: Titulo; src: url(titulo.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Texto; src: url(texto.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: Texto; src: url(texto-negrito.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+:root { --fundo: #070B08; --creme: #F6F0DF; --matcha: #A9C158; --verde: #1F3D2B; color-scheme: dark; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--fundo); color: var(--creme); font: 500 1.125rem/1.55 Texto, system-ui, sans-serif; }
+h1, h2, h3, .marca { font-family: Titulo, Georgia, serif; font-weight: 400; text-wrap: balance; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--matcha); outline-offset: 4px; }
+
+.capa { position: relative; min-height: 100svh; display: flex; flex-direction: column; padding: 24px 24px 32px; isolation: isolate; }
+.capa > img { position: absolute; inset: auto 0 0; width: 100%; height: 78%; object-fit: cover; object-position: 50% 70%; z-index: -2; }
+.capa::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(var(--fundo) 24%, rgb(7 11 8 / .55) 46%, transparent 60%, transparent 74%, rgb(7 11 8 / .9)); }
+.marca { display: flex; align-items: center; gap: 10px; font-size: 1.3125rem; }
+.marca svg { width: 34px; height: 34px; }
+h1 { font-size: clamp(2.6rem, 11.5vw, 4.75rem); line-height: 1.05; margin-top: 32px; }
+h1 span { color: var(--matcha); display: block; }
+.capa p { margin-top: 16px; max-width: 34ch; }
+.acao { margin-top: auto; }
+.botao { display: block; padding: 18px 28px; border-radius: 14px; background: var(--matcha); color: #14261B; font-weight: 700; font-size: 1.1875rem; text-align: center; text-decoration: none; }
+.botao:hover { background: #BBD169; }
+.botao:not([href]) { background: #3A4A3E; color: var(--creme); }
+.capa .nota { margin-top: 12px; max-width: none; text-align: center; font-size: .9375rem; }
+
+main { max-width: 1120px; margin: 0 auto; padding: 72px 24px; }
+h2 { font-size: clamp(1.9rem, 6vw, 2.75rem); line-height: 1.12; }
+.itens { list-style: none; padding: 0; margin-top: 32px; display: grid; gap: 40px; }
+.itens img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 85%; border-radius: 14px; }
+.itens h3 { font-size: 1.5rem; margin-top: 16px; line-height: 1.2; }
+.itens p { margin-top: 6px; }
+.convite { margin-top: 72px; padding: 40px 24px; border-radius: 20px; background: var(--verde); }
+.convite p { margin: 12px 0 28px; max-width: 48ch; }
+footer { max-width: 1120px; margin: 0 auto; padding: 0 24px 48px; font-size: .9375rem; }
+footer p + p { margin-top: 8px; }
+
+@media (min-width: 820px) {
+  .capa { padding: 40px max(48px, calc((100vw - 1120px) / 2 + 24px)); }
+  .capa > img { inset: 0 0 0 auto; width: 56%; height: 100%; object-position: 50% 60%; }
+  .capa::after { background: linear-gradient(90deg, var(--fundo) 44%, transparent 68%); }
+  .capa .texto { margin-top: auto; max-width: 560px; }
+  h1 { margin-top: 0; }
+  .acao { margin: 36px 0 auto; width: 340px; }
+  .itens { grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .convite { padding: 56px; }
+  .convite .botao { width: 340px; }
+}
+</style>
+</head>
+<body>
+<header class="capa">
+  <img src="capa.jpg" alt="Mãos segurando uma tigela de matcha espumado" width="1080" height="1350" fetchpriority="high">
+  <div class="marca">
+    <svg viewBox="50 10 300 380" aria-hidden="true"><path fill="#A9C158" d="M194 200C112 172 104 92 216 22C284 92 276 172 194 200Z"/><path fill="#F6F0DF" d="M78 222H322C322 306 276 352 246 360V376H154V360C124 352 78 306 78 222Z"/></svg>
+    promo.chá
+  </div>
+  <div class="texto">
+    <h1>Seu ritual do chá. <span>Por menos.</span></h1>
+    <p>Ofertas de chá, matcha, bules e acessórios em um grupo grátis no WhatsApp.</p>
+  </div>
+  <div class="acao">
+    <a class="botao" data-grupo>Entrar no grupo grátis</a>
+    <p class="nota">Saia quando quiser.</p>
+  </div>
+</header>
+
+<main>
+  <h2>O que aparece por lá</h2>
+  <ul class="itens">
+    <li><img src="matcha.jpg" alt="Matcha sendo peneirado sobre uma tigela" width="800" height="1000" loading="lazy"><h3>Matcha e batedores</h3><p>Do pó para começar ao kit completo.</p></li>
+    <li><img src="infusoes.jpg" alt="Hortelã, hibisco e camomila sobre a mesa" width="800" height="1000" loading="lazy"><h3>Chás e infusões</h3><p>Folhas, flores e sachês para todo dia.</p></li>
+    <li><img style="object-position: 50% 55%" src="xicaras.jpg" alt="Brinde com duas xícaras de vidro" width="800" height="1000" loading="lazy"><h3>Bules, xícaras e canecas</h3><p>Para o cantinho do chá que só cresce.</p></li>
+  </ul>
+  <section class="convite">
+    <h2>A gente garimpa. Você só escolhe.</h2>
+    <p>Quando aparece um preço bom, o link chega no grupo. Você compra direto na loja, se quiser.</p>
+    <a class="botao" data-grupo>Entrar no grupo grátis</a>
+  </section>
+</main>
+
+<footer>
+  <p>Os links do grupo são de afiliado: podemos ganhar uma comissão pelas compras, sem custo extra para você.</p>
+  <p>Ao entrar em um grupo do WhatsApp, seu número pode ficar visível para outros participantes.</p>
+  <p><a href="https://www.instagram.com/promo.cha/">Instagram @promo.cha</a></p>
+</footer>
+
+<script>
+// Link de convite do grupo, usado em todos os botões.
+const GRUPO = 'https://chat.whatsapp.com/EUBwFjd720xHhVXG3G9QhD';
+
+for (const botao of document.querySelectorAll('[data-grupo]')) {
+  if (/^https:\/\/chat\.whatsapp\.com\/\w+/.test(GRUPO)) botao.href = GRUPO;
+  else botao.textContent = 'O grupo abre em breve';
+}
+</script>
+</body>
+</html>
