@@ -38,6 +38,11 @@ h1 span { color: var(--matcha); display: block; }
 
 main { max-width: 1120px; margin: 0 auto; padding: 72px 24px; }
 h2 { font-size: clamp(1.9rem, 6vw, 2.75rem); line-height: 1.12; }
+.exemplo { display: grid; gap: 36px; margin-bottom: 80px; }
+.exemplo p { margin-top: 14px; max-width: 40ch; }
+.exemplo figure { justify-self: center; width: min(100%, 320px); }
+.exemplo img { display: block; width: 100%; height: auto; border: 8px solid #232826; border-radius: 32px; }
+.exemplo figcaption { margin-top: 12px; text-align: center; font-size: .9375rem; }
 .itens { list-style: none; padding: 0; margin-top: 32px; display: grid; gap: 40px; }
 .itens img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 85%; border-radius: 14px; }
 .itens h3 { font-size: 1.5rem; margin-top: 16px; line-height: 1.2; }
@@ -58,6 +63,7 @@ footer p + p { margin-top: 8px; }
   .capa .selo { margin-top: 0; }
   h1 { margin-top: 24px; }
   .acao { margin: 36px 0 auto; width: 380px; }
+  .exemplo { grid-template-columns: 1fr 1fr; align-items: center; margin-bottom: 112px; }
   .itens { grid-template-columns: repeat(3, 1fr); gap: 28px; }
   .convite { padding: 56px; }
   .convite .botao { width: 380px; }
@@ -84,6 +90,16 @@ footer p + p { margin-top: 8px; }
 </header>
 
 <main>
+  <section class="exemplo">
+    <div>
+      <h2>É assim que chega no seu WhatsApp</h2>
+      <p>Foto do produto, preço antigo, preço com desconto e o link para comprar. Gostou, é só tocar.</p>
+    </div>
+    <figure>
+      <img src="oferta.jpg" alt="Mensagem do grupo: Twinings Camomila, Mel e Baunilha com 10 sachês, de R$ 23,90 por R$ 14,64, com link da Amazon" width="393" height="774" loading="lazy">
+      <figcaption>Oferta enviada no grupo. O preço pode ter mudado.</figcaption>
+    </figure>
+  </section>
   <h2>O que aparece por lá</h2>
   <ul class="itens">
     <li><img src="matcha.jpg" alt="Matcha sendo peneirado sobre uma tigela" width="800" height="1000" loading="lazy"><h3>Matcha e batedores</h3><p>Do pó para começar ao kit completo.</p></li>
